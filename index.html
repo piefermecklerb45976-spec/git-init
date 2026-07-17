@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>个人作品集 - Creative Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="logo">Portfolio</div>
+            <ul class="nav-links">
+                <li><a href="#hero">首页</a></li>
+                <li><a href="#portfolio">作品</a></li>
+                <li><a href="#skills">技能</a></li>
+                <li><a href="#contact">联系</a></li>
+            </ul>
+            <button class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <section id="hero" class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title">
+                <span class="title-text">创意设计师</span>
+                <span class="title-gradient">探索无限可能</span>
+            </h1>
+            <p class="hero-subtitle">专注于用户体验设计与前端开发，创造令人难忘的数字体验</p>
+            <div class="hero-buttons">
+                <button class="btn btn-primary" onclick="scrollToSection('portfolio')">查看作品</button>
+                <button class="btn btn-secondary" onclick="scrollToSection('contact')">联系我</button>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="scroll-arrow"></div>
+        </div>
+    </section>
+
+    <section id="portfolio" class="portfolio">
+        <div class="section-header">
+            <h2 class="section-title">精选作品</h2>
+            <p class="section-subtitle">每一个项目都是独特的创意表达</p>
+        </div>
+        <div class="portfolio-grid">
+            <div class="portfolio-card" onclick="openModal(0)">
+                <div class="card-image">
+                    <img src="https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=modern%20web%20design%20interface%20with%20gradient%20colors&image_size=landscape_16_9" alt="项目1">
+                    <div class="card-overlay">
+                        <span class="card-category">UI设计</span>
+                    </div>
+                </div>
+                <div class="card-info">
+                    <h3 class="card-title">电商平台重设计</h3>
+                    <p class="card-description">为知名电商品牌打造全新的用户界面，提升转化率30%</p>
+                </div>
+            </div>
+            <div class="portfolio-card" onclick="openModal(1)">
+                <div class="card-image">
+                    <img src="https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=mobile%20app%20design%20screens%20dark%20theme&image_size=landscape_16_9" alt="项目2">
+                    <div class="card-overlay">
+                        <span class="card-category">APP设计</span>
+                    </div>
+                </div>
+                <div class="card-info">
+                    <h3 class="card-title">健康管理APP</h3>
+                    <p class="card-description">结合AI技术的智能健康管理应用，月活用户突破100万</p>
+                </div>
+            </div>
+            <div class="portfolio-card" onclick="openModal(2)">
+                <div class="card-image">
+                    <img src="https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=data%20visualization%20dashboard%20modern%20style&image_size=landscape_16_9" alt="项目3">
+                    <div class="card-overlay">
+                        <span class="card-category">数据可视化</span>
+                    </div>
+                </div>
+                <div class="card-info">
+                    <h3 class="card-title">企业数据看板</h3>
+                    <p class="card-description">实时数据监控与分析平台，助力企业决策智能化</p>
+                </div>
+            </div>
+            <div class="portfolio-card" onclick="openModal(3)">
+                <div class="card-image">
+                    <img src="https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=brand%20identity%20design%20logo%20stationery&image_size=landscape_16_9" alt="项目4">
+                    <div class="card-overlay">
+                        <span class="card-category">品牌设计</span>
+                    </div>
+                </div>
+                <div class="card-info">
+                    <h3 class="card-title">科技初创品牌VI</h3>
+                    <p class="card-description">从Logo到整套品牌视觉系统，打造专业科技形象</p>
+                </div>
+            </div>
+            <div class="portfolio-card" onclick="openModal(4)">
+                <div class="card-image">
+                    <img src="https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=3d%20illustration%20abstract%20shapes%20colors&image_size=landscape_16_9" alt="项目5">
+                    <div class="card-overlay">
+                        <span class="card-category">3D设计</span>
+                    </div>
+                </div>
+                <div class="card-info">
+                    <h3 class="card-title">品牌3D视觉</h3>
+                    <p class="card-description">运用3D技术创造沉浸式品牌视觉体验</p>
+                </div>
+            </div>
+            <div class="portfolio-card" onclick="openModal(5)">
+                <div class="card-image">
+                    <img src="https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=landing%20page%20design%20modern%20minimal&image_size=landscape_16_9" alt="项目6">
+                    <div class="card-overlay">
+                        <span class="card-category">网页设计</span>
+                    </div>
+                </div>
+                <div class="card-info">
+                    <h3 class="card-title">SaaS产品落地页</h3>
+                    <p class="card-description">高转化率的产品落地页设计，A/B测试优化</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills" class="skills">
+        <div class="section-header">
+            <h2 class="section-title">专业技能</h2>
+            <p class="section-subtitle">持续学习，不断提升</p>
+        </div>
+        <div class="skills-container">
+            <div class="skills-cloud">
+                <span class="skill-tag large">UI设计</span>
+                <span class="skill-tag medium">UX研究</span>
+                <span class="skill-tag small">Figma</span>
+                <span class="skill-tag large">前端开发</span>
+                <span class="skill-tag medium">React</span>
+                <span class="skill-tag small">Vue</span>
+                <span class="skill-tag medium">CSS3</span>
+                <span class="skill-tag large">JavaScript</span>
+                <span class="skill-tag small">TypeScript</span>
+                <span class="skill-tag medium">响应式设计</span>
+                <span class="skill-tag small">动画设计</span>
+                <span class="skill-tag large">品牌设计</span>
+            </div>
+            <div class="skills-progress">
+                <div class="progress-item">
+                    <div class="progress-header">
+                        <span>设计能力</span>
+                        <span>95%</span>
+                    </div>
+                    <div class="progress-bar">
+                        <div class="progress-fill" style="width: 95%"></div>
+                    </div>
+                </div>
+                <div class="progress-item">
+                    <div class="progress-header">
+                        <span>前端开发</span>
+                        <span>88%</span>
+                    </div>
+                    <div class="progress-bar">
+                        <div class="progress-fill" style="width: 88%"></div>
+                    </div>
+                </div>
+                <div class="progress-item">
+                    <div class="progress-header">
+                        <span>用户体验</span>
+                        <span>92%</span>
+                    </div>
+                    <div class="progress-bar">
+                        <div class="progress-fill" style="width: 92%"></div>
+                    </div>
+                </div>
+                <div class="progress-item">
+                    <div class="progress-header">
+                        <span>项目管理</span>
+                        <span>85%</span>
+                    </div>
+                    <div class="progress-bar">
+                        <div class="progress-fill" style="width: 85%"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact">
+        <div class="section-header">
+            <h2 class="section-title">联系我</h2>
+            <p class="section-subtitle">期待与您合作</p>
+        </div>
+        <div class="contact-container">
+            <div class="contact-form">
+                <form id="contactForm">
+                    <div class="form-group">
+                        <label for="name">姓名</label>
+                        <input type="text" id="name" placeholder="请输入您的姓名" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">邮箱</label>
+                        <input type="email" id="email" placeholder="请输入您的邮箱" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">留言</label>
+                        <textarea id="message" placeholder="请输入您的留言" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-full">发送消息</button>
+                </form>
+            </div>
+            <div class="contact-info">
+                <div class="contact-item">
+                    <i data-lucide="mail"></i>
+                    <div>
+                        <h4>邮箱</h4>
+                        <p>hello@portfolio.com</p>
+                    </div>
+                </div>
+                <div class="contact-item">
+                    <i data-lucide="phone"></i>
+                    <div>
+                        <h4>电话</h4>
+                        <p>+86 138 0000 0000</p>
+                    </div>
+                </div>
+                <div class="contact-item">
+                    <i data-lucide="map-pin"></i>
+                    <div>
+                        <h4>地址</h4>
+                        <p>北京市朝阳区创意园区</p>
+                    </div>
+                </div>
+                <div class="social-links">
+                    <a href="#" class="social-link"><i data-lucide="github"></i></a>
+                    <a href="#" class="social-link"><i data-lucide="twitter"></i></a>
+                    <a href="#" class="social-link"><i data-lucide="linkedin"></i></a>
+                    <a href="#" class="social-link"><i data-lucide="instagram"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <p>&copy; 2024 Creative Portfolio. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <div class="modal" id="modal">
+        <div class="modal-content">
+            <button class="modal-close" onclick="closeModal()">
+                <i data-lucide="x"></i>
+            </button>
+            <div class="modal-image">
+                <img id="modalImg" src="" alt="项目详情">
+            </div>
+            <div class="modal-info">
+                <h3 id="modalTitle"></h3>
+                <span id="modalCategory"></span>
+                <p id="modalDesc"></p>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
