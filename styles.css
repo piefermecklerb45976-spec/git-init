@@ -131,7 +131,9 @@ body {
     padding: 0 2rem;
     position: relative;
     overflow: hidden;
-    background: linear-gradient(135deg, rgba(15, 15, 26, 0.95) 0%, rgba(26, 26, 46, 0.95) 100%);
+    background-image: url('https://picsum.photos/id/1/1920/1080');
+    background-size: cover;
+    background-position: center;
 }
 
 .hero::before {
@@ -141,8 +143,7 @@ body {
     left: 0;
     width: 100%;
     height: 100%;
-    background: radial-gradient(circle at 50% 50%, rgba(0, 212, 255, 0.1) 0%, transparent 50%);
-    animation: pulse 4s ease-in-out infinite;
+    background: linear-gradient(135deg, rgba(15, 15, 26, 0.85) 0%, rgba(26, 26, 46, 0.9) 100%);
     z-index: 0;
 }
 
@@ -153,11 +154,9 @@ body {
     left: 0;
     width: 100%;
     height: 100%;
-    background-image: url('https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=abstract%20digital%20art%20background%20with%20neon%20cyan%20and%20pink%20gradient%20geometric%20shapes%20dark%20theme&image_size=landscape_16_9');
-    background-size: cover;
-    background-position: center;
-    opacity: 0.15;
-    z-index: -1;
+    background: radial-gradient(circle at 50% 50%, rgba(0, 212, 255, 0.15) 0%, transparent 50%);
+    animation: pulse 4s ease-in-out infinite;
+    z-index: 0;
 }
 
 @keyframes pulse {
@@ -403,10 +402,10 @@ section {
     left: 0;
     width: 100%;
     height: 100%;
-    background-image: url('https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=digital%20technology%20abstract%20circuit%20pattern%20dark%20blue%20background&image_size=landscape_16_9');
+    background-image: url('https://picsum.photos/id/3/1200/600');
     background-size: cover;
     background-position: center;
-    opacity: 0.08;
+    opacity: 0.25;
     border-radius: 20px;
     z-index: 0;
 }
@@ -503,10 +502,10 @@ section {
     left: 0;
     width: 100%;
     height: 100%;
-    background-image: url('https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=modern%20minimalist%20contact%20form%20background%20gradient%20purple%20blue&image_size=landscape_16_9');
+    background-image: url('https://picsum.photos/id/4/1200/600');
     background-size: cover;
     background-position: center;
-    opacity: 0.06;
+    opacity: 0.2;
     z-index: 0;
 }
 
