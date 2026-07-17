@@ -131,6 +131,7 @@ body {
     padding: 0 2rem;
     position: relative;
     overflow: hidden;
+    background: linear-gradient(135deg, rgba(15, 15, 26, 0.95) 0%, rgba(26, 26, 46, 0.95) 100%);
 }
 
 .hero::before {
@@ -142,6 +143,21 @@ body {
     height: 100%;
     background: radial-gradient(circle at 50% 50%, rgba(0, 212, 255, 0.1) 0%, transparent 50%);
     animation: pulse 4s ease-in-out infinite;
+    z-index: 0;
+}
+
+.hero::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-image: url('https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=abstract%20digital%20art%20background%20with%20neon%20cyan%20and%20pink%20gradient%20geometric%20shapes%20dark%20theme&image_size=landscape_16_9');
+    background-size: cover;
+    background-position: center;
+    opacity: 0.15;
+    z-index: -1;
 }
 
 @keyframes pulse {
@@ -373,6 +389,31 @@ section {
     grid-template-columns: 1fr 1fr;
     gap: 3rem;
     align-items: center;
+    position: relative;
+    background: rgba(0, 212, 255, 0.03);
+    padding: 2rem;
+    border-radius: 20px;
+    border: 1px solid rgba(0, 212, 255, 0.1);
+}
+
+.skills-container::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-image: url('https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=digital%20technology%20abstract%20circuit%20pattern%20dark%20blue%20background&image_size=landscape_16_9');
+    background-size: cover;
+    background-position: center;
+    opacity: 0.08;
+    border-radius: 20px;
+    z-index: 0;
+}
+
+.skills-cloud, .skills-progress {
+    position: relative;
+    z-index: 1;
 }
 
 .skills-cloud {
@@ -452,6 +493,26 @@ section {
     display: grid;
     grid-template-columns: 1fr 1fr;
     gap: 3rem;
+    position: relative;
+}
+
+.contact-container::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-image: url('https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=modern%20minimalist%20contact%20form%20background%20gradient%20purple%20blue&image_size=landscape_16_9');
+    background-size: cover;
+    background-position: center;
+    opacity: 0.06;
+    z-index: 0;
+}
+
+.contact-form, .contact-info {
+    position: relative;
+    z-index: 1;
 }
 
 .contact-form {
